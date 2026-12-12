@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101713">
+  <meta name="description" content="Lonko BBQ Experience en Arequipa: parrilla, fútbol, buena música y una bebida local Prende y Apaga de cortesía. Reserva tu lugar.">
+  <title>Lonko BBQ Experience | Food · Football · Friends</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#101713;--ink2:#17231d;--cream:#f4f0e7;--muted:#b9c2b9;--lime:#c9f36a;--orange:#f18b53;--line:rgba(255,255,255,.14);--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:"DM Sans",sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}button{font:inherit}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.13em;font-size:13px}.brand-mark{width:34px;height:34px;border:1px solid var(--lime);border-radius:50%;display:grid;place-items:center;color:var(--lime);font-family:Georgia;font-size:19px}
+    .nav-right{display:flex;align-items:center;gap:22px;color:#d7ddd5;font-size:13px}.lang{border:1px solid var(--line);background:transparent;color:var(--cream);padding:8px 12px;border-radius:30px;cursor:pointer}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.03fr .97fr;align-items:center;gap:42px;padding:68px 0 82px;position:relative}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before{content:"";width:28px;height:1px;background:var(--lime)}
+    h1,h2,h3,p{margin-top:0}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(52px,7vw,88px);line-height:.98;letter-spacing:-.045em;margin:24px 0}.hero h1 em{color:var(--lime);font-style:normal}.lead{font-size:17px;color:#c5cec5;max-width:520px;line-height:1.75}
+    .hero-actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 22px;border-radius:5px;font-weight:800;font-size:13px;letter-spacing:.03em;transition:.2s}.btn-primary{background:var(--lime);color:#182016}.btn-primary:hover{transform:translateY(-3px);box-shadow:0 12px 30px #c9f36a30}.btn-ghost{border:1px solid var(--line);color:var(--cream)}.micro{color:#89958b;font-size:11px;margin-top:16px}
+    .hero-visual{height:520px;position:relative}.hero-photo{position:absolute;inset:0 0 25px 25px;border-radius:4px;background:linear-gradient(180deg,transparent 50%,#080d0a99),url("https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1300&q=85") center/cover}.photo-tag{position:absolute;left:0;bottom:0;background:var(--lime);color:#172016;padding:18px 22px;min-width:190px}.photo-tag strong{display:block;font-family:"Playfair Display",serif;font-size:30px;line-height:1}.photo-tag span{font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+    .stamp{position:absolute;right:-15px;top:32px;width:112px;height:112px;border:1px solid var(--lime);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--lime);font-size:10px;line-height:1.35;letter-spacing:.12em;transform:rotate(12deg);background:#101713d9}
+    .ticker{background:var(--lime);color:#172016;overflow:hidden;white-space:nowrap;padding:13px 0;font-size:12px;font-weight:800;letter-spacing:.17em}.ticker span{padding:0 24px}
+    .section{padding:100px 0}.section-head{max-width:660px;margin-bottom:48px}.section h2{font-family:"Playfair Display",serif;font-size:clamp(38px,5vw,58px);line-height:1.05;letter-spacing:-.03em;margin:15px 0}.section-intro{color:#aeb9af;font-size:15px;max-width:570px}
+    .experience-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}.exp-card{background:var(--ink2);padding:28px;min-height:225px;border:1px solid var(--line)}.exp-icon{font-size:25px;margin-bottom:30px}.exp-card h3{font-family:"Playfair Display",serif;font-size:24px;margin-bottom:9px}.exp-card p{color:#aeb9af;font-size:13px;margin:0}
+    .drink{background:#e9e3d5;color:#182019;display:grid;grid-template-columns:1fr 1fr;min-height:410px}.drink-img{background:url("https://images.unsplash.com/photo-1513558161293-cdaf765edfd4?auto=format&fit=crop&w=1100&q=85") center/cover;min-height:360px}.drink-copy{padding:clamp(30px,6vw,75px);display:flex;flex-direction:column;justify-content:center}.drink-copy .eyebrow{color:#647d37}.drink-copy .eyebrow:before{background:#647d37}.drink-copy h2{font-family:"Playfair Display",serif;font-size:clamp(38px,5vw,58px);line-height:1;margin:18px 0}.drink-copy p{color:#4c554b;max-width:440px}.free{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#3d5b20;margin-top:8px}.free b{font-size:28px;color:#172016;letter-spacing:-.04em}
+    .schedule{background:#17231d}.schedule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}.slot{background:#17231d;padding:28px}.time{color:var(--lime);font-size:12px;font-weight:800;letter-spacing:.15em}.slot h3{font-family:"Playfair Display",serif;font-size:24px;margin:12px 0 6px}.slot p{font-size:13px;color:#aeb9af;margin:0}
+    .price-row{display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0;margin-top:35px}.price-row h3{font-family:"Playfair Display",serif;font-size:28px;margin:0 0 6px}.price-row p{color:#aeb9af;margin:0;font-size:13px}.price{font-size:52px;font-weight:800;color:var(--lime);letter-spacing:-.06em}.price small{font-size:13px;letter-spacing:0;color:#aeb9af}
+    .location{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.location-card{background:var(--ink2);padding:34px;border:1px solid var(--line)}.location-card h3{font-family:"Playfair Display",serif;font-size:30px;margin:12px 0}.location-card p{color:#aeb9af;font-size:14px}.location-art{min-height:310px;background:linear-gradient(0deg,#101713bb,#10171322),url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1100&q=85") center/cover;display:flex;align-items:end;padding:25px}
+    .reserve{background:var(--lime);color:#172016;padding:75px 0;text-align:center}.reserve h2{font-family:"Playfair Display",serif;font-size:clamp(42px,6vw,68px);line-height:1;margin:15px auto;max-width:760px}.reserve p{color:#405039;max-width:540px;margin:0 auto 26px}.reserve .btn{background:#172016;color:white}.reserve .eyebrow{color:#526d2b}.reserve .eyebrow:before{background:#526d2b}
+    footer{padding:28px 0;color:#829087;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding:55px 0 70px;gap:35px}.hero-visual{height:390px}.hero-photo{inset:0 0 20px 15px}.stamp{right:0}.experience-grid{grid-template-columns:1fr}.exp-card{min-height:170px}.drink{grid-template-columns:1fr}.drink-img{min-height:260px}.schedule-grid{grid-template-columns:1fr}.location{grid-template-columns:1fr;gap:20px}.section{padding:72px 0}.nav-right .nav-link{display:none}}
+    @media(max-width:440px){.wrap{width:min(100% - 28px,1160px)}.hero h1{font-size:54px}.hero-visual{height:320px}.photo-tag{padding:13px 16px}.price-row{grid-template-columns:1fr}.price{font-size:44px}.nav{height:65px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#"><span class="brand-mark">L</span><span>LONKO <span style="color:var(--lime)">HOSTEL</span></span></a>
+    <div class="nav-right"><a class="nav-link" href="#experience">THE EXPERIENCE</a><a class="nav-link" href="#schedule">SCHEDULE</a><a class="nav-link" href="#location">LOCATION</a><button class="lang" id="langBtn" type="button" aria-label="Switch language">EN / ES</button></div>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow" data-es="UNA TARDE DIFERENTE EN AREQUIPA" data-en="A DIFFERENT KIND OF SUNDAY IN AREQUIPA">UNA TARDE DIFERENTE EN AREQUIPA</div>
+        <h1 data-es="FUEGO.<br><em>SABOR.</em><br>BUENA GENTE." data-en="FIRE.<br><em>FLAVOUR.</em><br>GOOD PEOPLE.">FUEGO.<br><em>SABOR.</em><br>BUENA GENTE.</h1>
+        <p class="lead" data-es="Una parrilla para compartir, fútbol para disfrutar y una bebida local de cortesía. Ven solo, con amigos o conoce gente nueva. La mesa es para todos." data-en="A BBQ to share, football to enjoy, and a complimentary local drink. Come solo, bring friends, and meet new people. There's room for everyone.">Una parrilla para compartir, fútbol para disfrutar y una bebida local de cortesía. Ven solo, con amigos o conoce gente nueva. La mesa es para todos.</p>
+        <div class="hero-actions"><a class="btn btn-primary reserve-link" href="#reserve"><span data-es="RESERVA TU LUGAR" data-en="SAVE YOUR SPOT">RESERVA TU LUGAR</span> ↗</a><a class="btn btn-ghost" href="#schedule" data-es="VER EL PLAN ↓" data-en="SEE THE PLAN ↓">VER EL PLAN ↓</a></div>
+        <div class="micro" data-es="DOMINGO 13 DE DICIEMBRE · DESDE LAS 3:00 PM · AREQUIPA" data-en="SUNDAY, DECEMBER 13 · FROM 3:00 PM · AREQUIPA">DOMINGO 13 DE DICIEMBRE · DESDE LAS 3:00 PM · AREQUIPA</div>
+      </div>
+      <div class="hero-visual"><div class="hero-photo"></div><div class="stamp">FOOD<br>FOOTBALL<br>FRIENDS<br>✦ AREQUIPA ✦</div><div class="photo-tag"><span data-es="UNA EXPERIENCIA PARA COMPARTIR" data-en="MADE TO BE SHARED">UNA EXPERIENCIA PARA COMPARTIR</span><strong>S/ 25</strong></div></div>
+    </section>
+
+    <div class="ticker"><span>GOOD FOOD ✳ GREAT PEOPLE ✳ FOOTBALL ✳ LOCAL FLAVOUR ✳</span><span>GOOD FOOD ✳ GREAT PEOPLE ✳ FOOTBALL ✳ LOCAL FLAVOUR ✳</span></div>
+
+    <section class="wrap section" id="experience">
+      <div class="section-head"><div class="eyebrow" data-es="MÁS QUE UNA PARRILLA" data-en="MORE THAN JUST A BBQ">MÁS QUE UNA PARRILLA</div><h2 data-es="Ven por la comida.<br>Quédate por el ambiente." data-en="Come for the food.<br>Stay for the vibe.">Ven por la comida.<br>Quédate por el ambiente.</h2><p class="section-intro" data-es="Un punto de encuentro para viajeros y gente local. Buena comida, pasión por el fútbol y la oportunidad de compartir una tarde diferente." data-en="A meeting point for travellers and locals. Good food, football passion, and the chance to share a different kind of afternoon.">Un punto de encuentro para viajeros y gente local. Buena comida, pasión por el fútbol y la oportunidad de compartir una tarde diferente.</p></div>
+      <div class="experience-grid">
+        <article class="exp-card"><div class="exp-icon">🔥</div><h3 data-es="Parrilla recién hecha" data-en="Fresh off the grill">Parrilla recién hecha</h3><p data-es="Una porción de parrilla preparada para disfrutar y compartir." data-en="A BBQ serving prepared to enjoy and share.">Una porción de parrilla preparada para disfrutar y compartir.</p></article>
+        <article class="exp-card"><div class="exp-icon">⚽</div><h3 data-es="Fútbol en pantalla" data-en="Football on screen">Fútbol en pantalla</h3><p data-es="Dos encuentros para vivir la emoción del fútbol acompañado." data-en="Two matches to enjoy with fellow fans.">Dos encuentros para vivir la emoción del fútbol acompañado.</p></article>
+        <article class="exp-card"><div class="exp-icon">🌍</div><h3 data-es="Gente de todo el mundo" data-en="People from everywhere">Gente de todo el mundo</h3><p data-es="Conoce viajeros, comparte historias y haz nuevos amigos." data-en="Meet travellers, share stories, and make new friends.">Conoce viajeros, comparte historias y haz nuevos amigos.</p></article>
+      </div>
+    </section>
+
+    <section class="drink">
+      <div class="drink-img" role="img" aria-label="Bebida refrescante servida en un vaso"></div>
+      <div class="drink-copy"><div class="eyebrow" data-es="UN SABOR LOCAL DE BIENVENIDA" data-en="A LOCAL WELCOME TREAT">UN SABOR LOCAL DE BIENVENIDA</div><h2 data-es="Prende y<br>Apaga." data-en="Prende y<br>Apaga.">Prende y<br>Apaga.</h2><p data-es="Hay sabores que tienes que probar cuando estás en Arequipa. Te invitamos a descubrir esta bebida local durante nuestra BBQ Experience." data-en="Some flavours are a must-try when you're in Arequipa. We're inviting you to discover this local drink during our BBQ Experience.">Hay sabores que tienes que probar cuando estás en Arequipa. Te invitamos a descubrir esta bebida local durante nuestra BBQ Experience.</p><div class="free"><b>GRATIS</b><span data-es="Una bebida de cortesía por persona" data-en="One complimentary drink per guest">Una bebida de cortesía por persona</span></div></div>
+    </section>
+
+    <section class="schedule section" id="schedule">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow" data-es="EL PLAN" data-en="THE LINE-UP">EL PLAN</div><h2 data-es="Una tarde.<br>Dos partidazos." data-en="One afternoon.<br>Two big matches.">Una tarde.<br>Dos partidazos.</h2><p class="section-intro" data-es="Llega temprano, encuentra tu sitio y disfruta la tarde con nosotros." data-en="Arrive early, find your spot, and enjoy the afternoon with us.">Llega temprano, encuentra tu sitio y disfruta la tarde con nosotros.</p></div>
+        <div class="schedule-grid">
+          <article class="slot"><div class="time">03:00 PM</div><h3>Real Madrid</h3><p data-es="Nos reunimos para ver el partido." data-en="Gather around and watch the match.">Nos reunimos para ver el partido.</p></article>
+          <article class="slot"><div class="time">05:00 PM</div><h3 data-es="Final del campeonato peruano" data-en="Peruvian Championship Final">Final del campeonato peruano</h3><p data-es="La emoción del fútbol peruano en comunidad." data-en="Experience Peruvian football together.">La emoción del fútbol peruano en comunidad.</p></article>
+          <article class="slot"><div class="time" data-es="DURANTE LA TARDE" data-en="ALL AFTERNOON">DURANTE LA TARDE</div><h3 data-es="BBQ & good vibes" data-en="BBQ & good vibes">BBQ & good vibes</h3><p data-es="Parrilla, bebida local de cortesía y nuevos amigos." data-en="BBQ, a complimentary local drink, and new friends.">Parrilla, bebida local de cortesía y nuevos amigos.</p></article>
+        </div>
+        <div class="price-row"><div><h3 data-es="Tu entrada a la experiencia" data-en="Your ticket to the experience">Tu entrada a la experiencia</h3><p data-es="Incluye una porción de parrilla y una bebida Prende y Apaga de cortesía." data-en="Includes one BBQ serving and one complimentary Prende y Apaga drink.">Incluye una porción de parrilla y una bebida Prende y Apaga de cortesía.</p></div><div class="price">S/25 <small>/ PERSONA</small></div></div>
+      </div>
+    </section>
+
+    <section class="wrap section location" id="location">
+      <div class="location-art"><span class="eyebrow" data-es="NOS VEMOS EN AREQUIPA" data-en="SEE YOU IN AREQUIPA">NOS VEMOS EN AREQUIPA</span></div>
+      <div class="location-card"><div class="eyebrow" data-es="EL PUNTO DE ENCUENTRO" data-en="THE MEETING POINT">EL PUNTO DE ENCUENTRO</div><h3>Lonko Hostel</h3><p data-es="Ven a compartir la tarde con viajeros y gente local en Lonko Hostel, Arequipa." data-en="Join travellers and locals for an afternoon together at Lonko Hostel, Arequipa.">Ven a compartir la tarde con viajeros y gente local en Lonko Hostel, Arequipa.</p><a class="btn btn-ghost" href="#reserve" style="margin-top:10px" data-es="QUIERO IR ↗" data-en="I'M IN ↗">QUIERO IR ↗</a></div>
+    </section>
+
+    <section class="reserve" id="reserve"><div class="wrap"><div class="eyebrow" data-es="LOS BUENOS PLANES SE COMPARTEN" data-en="GOOD PLANS ARE MEANT TO BE SHARED">LOS BUENOS PLANES SE COMPARTEN</div><h2 data-es="¿Te guardamos<br>un lugar?" data-en="Shall we save<br>you a spot?">¿Te guardamos<br>un lugar?</h2><p data-es="Escríbenos por WhatsApp para reservar. Ven solo o con amigos. ¡Te esperamos!" data-en="Message us on WhatsApp to reserve. Come solo or bring friends. See you there!">Escríbenos por WhatsApp para reservar. Ven solo o con amigos. ¡Te esperamos!</p><a class="btn reserve-link" id="whatsappBtn" href="#" target="_blank" rel="noopener">WHATSAPP · RESERVAR ↗</a><div style="font-size:11px;margin-top:17px;opacity:.7" data-es="S/25 por persona · Cupos sujetos a disponibilidad" data-en="S/25 per person · Subject to availability">S/25 por persona · Cupos sujetos a disponibilidad</div></div></section>
+  </main>
+  <footer class="wrap"><span>© LONKO HOSTEL · AREQUIPA, PERÚ</span><span>FOOD · FOOTBALL · FRIENDS</span></footer>
+
+  <script>
+    // CONFIGURA AQUÍ el WhatsApp de reservas: código de país + número, solo dígitos.
+    // Ejemplo Perú: 51987654321. Reemplaza el valor antes de publicar.
+    const WHATSAPP_NUMBER = "519XXXXXXXX";
+    const MESSAGE = "Hola! Quiero reservar mi lugar para la Lonko BBQ Experience del domingo 13 de diciembre. Somos ___ persona(s).";
+    const whatsappURL = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(MESSAGE);
+    document.getElementById("whatsappBtn").href = whatsappURL;
+    document.querySelectorAll(".reserve-link").forEach(a => a.href = whatsappURL);
+
+    let language = "es";
+    document.getElementById("langBtn").addEventListener("click", () => {
+      language = language === "es" ? "en" : "es";
+      document.documentElement.lang = language;
+      document.querySelectorAll("[data-es][data-en]").forEach(el => {
+        el.innerHTML = el.getAttribute("data-" + language);
+      });
+      document.getElementById("langBtn").textContent = language === "es" ? "EN / ES" : "ES / EN";
+    });
+  </script>
+</body>
+</html>
